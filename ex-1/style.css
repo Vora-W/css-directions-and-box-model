@@ -1,1 +1,52 @@
-/* Start coding here */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Sarabun', sans-serif;
+  line-height: 1.5;
+  color: #333;
+}
+
+header {
+  background-color: #2d638085;
+  color: #2c3e50;
+  padding: 2rem;
+  text-align: left;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: bolder;
+}
+
+main {
+  background-color: white;
+}
+
+section {
+  width: 40%;
+  background-color: #a8bfcc85;
+  margin: 2rem;
+  padding: 1rem;
+  border: 2px solid #2c3e50;
+}
+
+section h2 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+}
+
+section img {
+  width: auto;
+  height: auto;
+  margin : 1rem;
+}
+
+section p {
+  font-size: 1rem;
+  color: #2c3e50;
+ }
