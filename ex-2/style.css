@@ -1,1 +1,21 @@
 /* Start coding here */
+
+.Border3 {
+    border:24px solid crimson;
+    height: 80vh;
+    background-color: khaki ;
+}
+
+.Border1 {
+    border: 16px solid lightgray;
+}
+
+.Border2 {
+    border: 16px solid black;
+}
+
+#Text {
+    font-size: 72px;
+    text-align: center;
+    margin-top: 30px;
+}

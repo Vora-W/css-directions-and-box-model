@@ -1,1 +1,33 @@
 /* Start coding here */
+body > .content-box {
+    background-color: #92AABD;
+    height: 120px;
+    padding: 42px 0px 0px 55px;
+    color:hsl(206, 56%, 22%);
+    font-size: 32px;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.box1 {
+    border: 10 solid saddlebrown;
+    background-color:#E4E9ED;
+    border-top: 50px solid white;
+    border-left: 50px solid white;
+    border-bottom: 50px solid white;
+    height: 321px;
+    width: 536px;
+    padding: 30px;
+}
+
+.box1 .border-box1{
+    border: 5px solid hsl(206, 56%, 22%);
+}
+
+.box1 #title {
+    color: #183B56;
+    font-size: 24px;
+    font-weight: 400;
+    padding-top: 20px;
+
+}
